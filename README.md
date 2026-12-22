@@ -7,7 +7,7 @@ Interested in software development, data engineering, and building scalable, dat
 ### Technical Skills
 - **Languages:** C, C++, Python, SQL
 - **Core CS:** DSA, DBMS, OOP, Operating Systems, Computer Networks
-- **Domains:** Data Engineering, AI/ML, Cloud Security
+- **Domains:** Software development, Data Engineering, AI/ML, Cloud Computing
 - **Tools:** Git, GitHub, VS Code, Docker
 
 ### Connect
